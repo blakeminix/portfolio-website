@@ -43,7 +43,7 @@ const Home: React.FC = () => {
 				<p className="rounded-lg text-base mb-4 lg:mb-12" id="about">
 			 		I graduated with a Bachelor's degree in computer science from <a href="https://www.gatech.edu/" target="_blank" rel="noopener noreferrer" className='text-blue-400 hover:underline'>Georgia Tech</a> in December 2024, with threads in Systems & Architecture and Information Internetworks.<br /><br />
 					My coursework focused primarily on computer science, computer engineering, computer networking, software engineering, and mathematics.<br /><br />
-			 		In my free time, I enjoy coding, building projects, and learning new technologies.
+			 		In my free time, I enjoy coding, problem-solving, building projects, and learning new technologies.
 			 		I'm always looking for new opportunities to learn and grow, so if you have any questions or would like to connect, feel free to reach out.
 				</p>
 				<p className="h-8" ref={projectsRef}></p>
