@@ -1,5 +1,7 @@
 {
   "projects": {
     "default": "blakeminixportfolio"
-  }
+  },
+  "targets": {},
+  "etags": {}
 }
